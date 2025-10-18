@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @ Mike  L J
-- 👀 I’m interested in Cyber / Security / Justice
+- 👀 I’m interested in Cyber / Security / Justice / Electrics
 - 🌱 I’m currently learning Cybersecurity at Southampton Solent Uni, UK
 - 💞️ I’m looking to collaborate on various projects
 - 📫 How to reach me .. be creative..
